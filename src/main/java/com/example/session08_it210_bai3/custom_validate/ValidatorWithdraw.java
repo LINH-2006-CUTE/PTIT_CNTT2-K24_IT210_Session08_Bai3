@@ -11,6 +11,6 @@ public class ValidatorWithdraw implements ConstraintValidator<Annotation, Long> 
             return true;
         }
 
-        return value >= 50000;
+        return value >= 50000 && value <= 100000;
     }
 }
